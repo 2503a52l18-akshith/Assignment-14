@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechFest Registration</title>
+  <link rel="stylesheet" href="event.css" />
+</head>
+<body>
+  <section class="form-section">
+    <h2>SRU TechFest Registration</h2>
+    <form id="registrationForm">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="tel" id="phone" placeholder="Phone Number" required>
+      <input type="text" id="department" placeholder="Department" required>
+      <select id="event">
+        <option value="">Select Event</option>
+        <option>Hackathon</option>
+        <option>Coding Contest</option>
+        <option>Robotics</option>
+      </select>
+      <button type="submit">Register</button>
+    </form>
+    <p id="message"></p>
+  </section>
+
+  <script src="event.js"></script>
+</body>
+</html>
